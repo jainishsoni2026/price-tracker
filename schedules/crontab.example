@@ -1,0 +1,2 @@
+# 7 AM and 7 PM daily. Replace the path (escape spaces with a backslash).
+00 07,19 * * * cd /path/to/price-tracker && .venv/bin/python tracker.py >> cron.log 2>&1

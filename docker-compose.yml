@@ -1,0 +1,13 @@
+services:
+  tracker:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - path: .env        # optional; the tracker runs without it
+        required: false
+    volumes:
+      - tracker-data:/data
+    # Run every 12 hours (about 07:00 and 19:00 if started then).
+    entrypoint: ["sh", "-c", "while true; do docker-entrypoint.sh; sleep 43200; done"]
+volumes:
+  tracker-data:
