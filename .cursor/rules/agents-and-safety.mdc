@@ -1,0 +1,12 @@
+---
+description: Standing rules for AI agents in this repo (points to AGENTS.md)
+alwaysApply: true
+---
+# Rules for AI agents
+
+- Read `AGENTS.md` first and follow it. It describes layout, commands and repo rules.
+- Never commit secrets, tokens, `.env` files or personal data. Check the diff before pushing.
+- Plan first and ask before: deleting files, changing dependencies or CI, running paid API calls in loops, or pushing to the default branch. Work on a branch.
+- Run the repo's tests or lint before saying a change is done, and report failures plainly.
+- Tell the user in plain language what changed and why. Lead with the result.
+- Verified retailers only (see README). Do not add marketplaces or scalpers.
